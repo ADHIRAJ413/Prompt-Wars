@@ -6,7 +6,7 @@ const Hero = () => {
       <div className="hero-gradient-orb cyan" aria-hidden="true" />
       <div className="hero-gradient-orb magenta" aria-hidden="true" />
       <img
-        src="/stadium-aerial.png"
+        src="./stadium-aerial.png"
         alt=""
         className="hero-bg-image"
         aria-hidden="true"

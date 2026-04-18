@@ -6,7 +6,7 @@ const FEATURES = [
     tagColor: 'cyan',
     title: 'Predictive Crowd Intelligence',
     desc: 'Our AI swarm engine analyzes phone density, ticket scans, and historical patterns to predict crowd buildups 15 minutes before they happen — and automatically reroutes fans.',
-    image: '/stadium-aerial.png',
+    image: './stadium-aerial.png',
     imageAlt: 'Aerial view of crowd density patterns in a packed stadium at night',
     bullets: [
       'Real-time density mapping via edge computing',
@@ -20,7 +20,7 @@ const FEATURES = [
     tagColor: 'magenta',
     title: 'Seat-Side Smart Ordering',
     desc: 'Fans order Masala Chai, Vada Pav, or cold drinks from their seat with one tap. AI optimizes kitchen routing so food arrives by the next over break.',
-    image: '/food-ordering.png',
+    image: './food-ordering.png',
     imageAlt: 'Modern food ordering kiosk showing Indian stadium street food items on a touchscreen',
     bullets: [
       'One-tap ordering from seat via the app',
@@ -34,7 +34,7 @@ const FEATURES = [
     tagColor: 'orange',
     title: 'Navigate Without Looking',
     desc: 'A smart wristband vibrates with unique patterns to guide you. Two short pulses mean "turn left." Stadium floor LEDs light up your personalized path in real-time.',
-    image: '/wearable-band.png',
+    image: './wearable-band.png',
     imageAlt: 'Futuristic smart wristband glowing with cyan LED light on a person wrist inside a stadium',
     bullets: [
       'Works for visually impaired and elderly fans',
@@ -48,7 +48,7 @@ const FEATURES = [
     tagColor: 'green',
     title: 'See Your Path in the Real World',
     desc: 'Point your phone at the stadium and floating AR arrows guide you to your seat, the nearest restroom, or the fastest exit. Voice commands let you navigate hands-free.',
-    image: '/app-navigation.png',
+    image: './app-navigation.png',
     imageAlt: 'Person holding smartphone showing AR wayfinding arrows overlaid on a stadium corridor',
     bullets: [
       'AR overlay on live camera feed',

@@ -94,7 +94,7 @@ const LiveDashboard = () => {
           <div className="dashboard-body">
             <div className="dashboard-visual">
               <img
-                src="/dashboard-heatmap.png"
+                src="./dashboard-heatmap.png"
                 alt="Live stadium crowd density heatmap visualization showing high and low traffic zones"
                 loading="lazy"
                 decoding="async"
